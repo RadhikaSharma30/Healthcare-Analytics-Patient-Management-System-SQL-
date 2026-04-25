@@ -1,0 +1,501 @@
+bill_id,appointment_id,total_amount,status,payment_mode
+1,203,37745,Pending,Cash
+2,265,49714,Paid,Net Banking
+3,403,26196,Pending,Net Banking
+4,231,40040,Paid,Insurance
+5,109,29617,Paid,UPI
+6,328,15188,Pending,UPI
+7,425,48370,Pending,UPI
+8,310,13275,Pending,Net Banking
+9,148,42663,Paid,Cash
+10,369,24261,Paid,Net Banking
+11,388,20950,Pending,Net Banking
+12,206,4756,Paid,Cash
+13,278,41386,Paid,Net Banking
+14,167,10493,Paid,UPI
+15,488,42044,Pending,Net Banking
+16,54,42786,Pending,Net Banking
+17,50,31032,Pending,Card
+18,186,24786,Paid,Insurance
+19,233,16308,Pending,Card
+20,130,10393,Paid,Insurance
+21,43,36952,Paid,Insurance
+22,454,5394,Paid,UPI
+23,308,4563,Pending,UPI
+24,306,24123,Paid,Card
+25,76,7986,Paid,Net Banking
+26,328,29199,Pending,Cash
+27,24,29428,Pending,Insurance
+28,68,4661,Pending,Net Banking
+29,401,41398,Paid,UPI
+30,348,47212,Paid,UPI
+31,495,10551,Pending,Net Banking
+32,251,22385,Pending,Insurance
+33,420,13787,Paid,UPI
+34,121,36180,Paid,Net Banking
+35,230,6763,Paid,Insurance
+36,305,43655,Paid,UPI
+37,170,44827,Pending,Cash
+38,196,13538,Paid,Net Banking
+39,444,5403,Paid,Insurance
+40,13,46097,Paid,Insurance
+41,127,3667,Pending,Net Banking
+42,279,40150,Pending,Insurance
+43,369,37127,Paid,UPI
+44,368,14763,Pending,Cash
+45,5,12781,Pending,Net Banking
+46,499,38878,Paid,Card
+47,283,28788,Paid,UPI
+48,264,42599,Pending,UPI
+49,328,13402,Pending,Net Banking
+50,294,39438,Pending,Insurance
+51,456,30553,Pending,Card
+52,329,47964,Pending,Insurance
+53,51,38405,Pending,Net Banking
+54,358,16653,Pending,Card
+55,408,3383,Pending,Insurance
+56,390,16110,Pending,Insurance
+57,78,30099,Paid,Cash
+58,31,48985,Pending,Net Banking
+59,357,32331,Paid,UPI
+60,403,48797,Pending,Net Banking
+61,484,38653,Pending,UPI
+62,88,15991,Pending,Cash
+63,11,2671,Pending,Card
+64,239,15914,Paid,Card
+65,66,37238,Paid,Cash
+66,394,23282,Pending,UPI
+67,64,38312,Pending,Insurance
+68,293,46589,Pending,Cash
+69,66,25998,Paid,Cash
+70,345,2859,Pending,Insurance
+71,243,20805,Pending,Net Banking
+72,36,42386,Pending,Cash
+73,148,13429,Paid,Insurance
+74,192,42662,Paid,Insurance
+75,52,47300,Pending,Net Banking
+76,244,38473,Pending,Insurance
+77,180,9987,Paid,Card
+78,137,17998,Pending,UPI
+79,447,44197,Paid,Card
+80,45,41057,Paid,UPI
+81,282,41412,Pending,Cash
+82,296,22747,Pending,UPI
+83,187,37756,Paid,UPI
+84,402,26574,Pending,UPI
+85,225,13793,Pending,Cash
+86,9,5109,Paid,Cash
+87,268,30549,Paid,UPI
+88,316,30987,Pending,Cash
+89,481,40896,Paid,UPI
+90,244,3830,Paid,Net Banking
+91,385,14390,Paid,Insurance
+92,371,17971,Pending,Card
+93,104,41087,Paid,Cash
+94,155,28437,Pending,Net Banking
+95,18,10818,Pending,UPI
+96,140,42037,Pending,Card
+97,458,10518,Paid,Cash
+98,80,13427,Paid,UPI
+99,408,16247,Paid,UPI
+100,275,11930,Pending,UPI
+101,71,21495,Paid,Card
+102,264,6036,Paid,Cash
+103,152,32516,Paid,UPI
+104,103,32778,Paid,UPI
+105,245,8227,Paid,UPI
+106,336,49954,Paid,Cash
+107,259,33393,Paid,UPI
+108,13,25501,Pending,Cash
+109,269,31913,Paid,Cash
+110,26,45214,Pending,Card
+111,293,34065,Pending,UPI
+112,490,5439,Paid,Card
+113,84,8606,Paid,Cash
+114,307,15558,Paid,Cash
+115,378,33179,Pending,Cash
+116,257,39777,Paid,Cash
+117,335,31656,Pending,Cash
+118,138,41557,Paid,Insurance
+119,230,16531,Paid,Card
+120,380,48254,Pending,UPI
+121,464,4261,Pending,Insurance
+122,178,49634,Pending,Net Banking
+123,499,7093,Pending,Cash
+124,250,23239,Paid,UPI
+125,68,7724,Paid,Net Banking
+126,170,30617,Pending,Card
+127,136,35345,Paid,Card
+128,31,14819,Paid,UPI
+129,92,17744,Pending,Net Banking
+130,156,7300,Pending,Net Banking
+131,98,5645,Pending,Net Banking
+132,170,37638,Pending,Card
+133,88,34503,Paid,Net Banking
+134,457,12804,Paid,UPI
+135,118,31394,Paid,Insurance
+136,56,20874,Pending,Insurance
+137,210,24479,Paid,UPI
+138,209,22393,Pending,UPI
+139,238,22372,Pending,UPI
+140,34,18995,Pending,UPI
+141,207,48687,Paid,Cash
+142,408,43215,Paid,Insurance
+143,13,37184,Pending,Insurance
+144,205,37539,Pending,Cash
+145,178,26621,Pending,Cash
+146,10,18487,Pending,Insurance
+147,393,22241,Pending,Net Banking
+148,342,36638,Pending,UPI
+149,485,23423,Paid,Card
+150,315,6966,Paid,Net Banking
+151,281,15438,Pending,Cash
+152,7,48837,Paid,Insurance
+153,306,18427,Paid,Cash
+154,382,38790,Paid,Net Banking
+155,426,14221,Pending,Card
+156,463,21037,Pending,Cash
+157,164,46997,Pending,Net Banking
+158,339,11478,Paid,Net Banking
+159,120,23649,Pending,Net Banking
+160,413,35808,Pending,Insurance
+161,267,26393,Paid,Net Banking
+162,136,43391,Paid,Insurance
+163,346,20361,Paid,Net Banking
+164,479,4342,Paid,Cash
+165,318,46007,Pending,Card
+166,128,8270,Paid,Cash
+167,258,46118,Pending,Card
+168,369,23962,Paid,Card
+169,331,9588,Paid,Card
+170,467,16085,Paid,UPI
+171,71,9429,Paid,Card
+172,188,44898,Pending,Net Banking
+173,113,14847,Paid,Card
+174,80,16477,Paid,Cash
+175,412,25258,Paid,Net Banking
+176,410,46650,Pending,Card
+177,354,4059,Paid,Card
+178,428,43755,Paid,UPI
+179,271,25352,Pending,Card
+180,106,30669,Paid,Insurance
+181,487,39212,Paid,Net Banking
+182,21,40353,Pending,UPI
+183,234,17585,Pending,Cash
+184,130,39580,Paid,Insurance
+185,435,16788,Pending,Card
+186,90,44800,Pending,Net Banking
+187,298,11152,Paid,Net Banking
+188,393,44593,Paid,Card
+189,184,24878,Pending,Card
+190,206,35912,Pending,UPI
+191,328,43678,Paid,Cash
+192,419,7723,Paid,Net Banking
+193,149,10514,Paid,Net Banking
+194,79,13096,Paid,UPI
+195,55,9801,Paid,Insurance
+196,394,44319,Pending,Net Banking
+197,292,3400,Paid,Insurance
+198,17,17945,Pending,UPI
+199,93,47086,Pending,Insurance
+200,378,4391,Paid,UPI
+201,122,12383,Paid,Cash
+202,55,18048,Pending,Net Banking
+203,251,6433,Pending,Cash
+204,443,44090,Paid,Net Banking
+205,348,20586,Pending,UPI
+206,247,48951,Paid,Insurance
+207,370,29674,Pending,Insurance
+208,422,15395,Paid,Insurance
+209,71,44961,Paid,Card
+210,16,29753,Pending,Card
+211,369,44265,Pending,Cash
+212,131,17808,Paid,Cash
+213,186,30850,Paid,Cash
+214,469,3743,Paid,Cash
+215,494,2603,Pending,Insurance
+216,105,34651,Paid,UPI
+217,465,22423,Pending,Cash
+218,50,18954,Paid,Insurance
+219,292,33442,Pending,Insurance
+220,397,2384,Pending,Cash
+221,216,39987,Pending,UPI
+222,445,43344,Paid,Insurance
+223,128,32592,Paid,Cash
+224,174,3862,Paid,Cash
+225,44,9583,Pending,Net Banking
+226,437,14393,Pending,Net Banking
+227,278,38090,Paid,Insurance
+228,341,6124,Paid,UPI
+229,219,26995,Pending,Net Banking
+230,204,21281,Pending,UPI
+231,314,15151,Paid,Insurance
+232,396,44104,Paid,UPI
+233,118,4762,Pending,Net Banking
+234,260,27807,Paid,Card
+235,466,17215,Paid,UPI
+236,420,36133,Paid,Cash
+237,182,40026,Pending,UPI
+238,56,8885,Pending,Card
+239,330,32604,Paid,UPI
+240,40,24109,Pending,UPI
+241,271,3164,Pending,Insurance
+242,119,43575,Pending,Insurance
+243,443,16214,Pending,UPI
+244,90,39437,Paid,Card
+245,368,40090,Pending,Card
+246,272,48394,Pending,UPI
+247,17,7694,Pending,Cash
+248,170,8671,Pending,Insurance
+249,466,48441,Paid,Cash
+250,437,33848,Paid,Cash
+251,358,38004,Paid,Insurance
+252,145,44348,Paid,UPI
+253,260,18943,Pending,Cash
+254,433,5860,Paid,Cash
+255,305,43487,Paid,UPI
+256,95,23228,Pending,UPI
+257,420,11529,Pending,Insurance
+258,180,35686,Paid,Card
+259,73,41538,Paid,Cash
+260,255,13844,Pending,Insurance
+261,122,32977,Paid,UPI
+262,190,46843,Paid,Card
+263,93,18909,Pending,Card
+264,161,14990,Paid,UPI
+265,127,23503,Paid,Insurance
+266,364,3753,Pending,Card
+267,440,32921,Paid,Net Banking
+268,283,31082,Pending,Net Banking
+269,405,33397,Paid,Card
+270,207,19902,Paid,Insurance
+271,96,41732,Paid,UPI
+272,484,30521,Pending,Insurance
+273,89,13747,Paid,UPI
+274,111,44979,Pending,Insurance
+275,298,33475,Pending,Cash
+276,392,46528,Paid,Net Banking
+277,121,18361,Pending,Card
+278,469,38791,Paid,Net Banking
+279,276,11557,Pending,Cash
+280,316,38981,Paid,Cash
+281,161,43760,Paid,UPI
+282,361,33300,Paid,Card
+283,17,4643,Pending,Net Banking
+284,191,34568,Paid,Insurance
+285,336,15958,Paid,Insurance
+286,339,41198,Pending,Cash
+287,332,33188,Paid,Card
+288,127,5456,Pending,Cash
+289,54,3228,Paid,Card
+290,392,21123,Paid,Cash
+291,15,40459,Paid,Card
+292,436,34111,Paid,Card
+293,256,28439,Pending,Net Banking
+294,72,29574,Pending,Cash
+295,454,39557,Pending,Card
+296,316,10583,Paid,Cash
+297,373,35683,Paid,Insurance
+298,93,5603,Pending,Cash
+299,350,42353,Paid,Net Banking
+300,284,26499,Pending,Card
+301,465,49293,Pending,Card
+302,306,16185,Pending,Insurance
+303,377,8077,Pending,Insurance
+304,403,21344,Pending,Net Banking
+305,92,32015,Paid,Insurance
+306,387,12312,Paid,Cash
+307,433,33232,Pending,Card
+308,19,49819,Pending,UPI
+309,440,47531,Paid,UPI
+310,446,37381,Paid,UPI
+311,58,44739,Paid,Net Banking
+312,60,30077,Pending,Net Banking
+313,239,18343,Paid,UPI
+314,259,25466,Paid,Net Banking
+315,408,26522,Pending,UPI
+316,120,15131,Paid,Net Banking
+317,38,43858,Paid,Net Banking
+318,122,21704,Pending,Net Banking
+319,97,10982,Paid,Card
+320,17,40595,Pending,Insurance
+321,441,40053,Pending,Net Banking
+322,297,36608,Paid,Net Banking
+323,370,34210,Paid,Cash
+324,384,43383,Paid,Insurance
+325,294,25944,Pending,UPI
+326,183,30520,Pending,Cash
+327,22,49752,Paid,Insurance
+328,227,38480,Pending,Net Banking
+329,453,16698,Paid,Net Banking
+330,374,31196,Paid,Net Banking
+331,342,37249,Pending,Insurance
+332,262,26829,Paid,Insurance
+333,389,48176,Paid,Card
+334,75,47809,Pending,Card
+335,373,28907,Paid,Card
+336,400,29845,Pending,UPI
+337,317,12414,Pending,Card
+338,338,17704,Pending,Insurance
+339,348,14750,Pending,Insurance
+340,269,47424,Paid,Card
+341,233,44778,Pending,Cash
+342,223,46177,Pending,Cash
+343,390,42086,Pending,UPI
+344,188,28679,Paid,Cash
+345,340,33602,Pending,Insurance
+346,488,47758,Pending,Insurance
+347,229,44635,Paid,Card
+348,277,5608,Pending,Card
+349,80,21764,Paid,Insurance
+350,411,35328,Paid,Insurance
+351,267,3055,Paid,Insurance
+352,343,15297,Paid,UPI
+353,377,37552,Paid,Cash
+354,66,42978,Pending,Net Banking
+355,88,21768,Paid,Insurance
+356,237,25802,Pending,Net Banking
+357,261,3183,Pending,Card
+358,261,25180,Paid,Insurance
+359,50,10721,Paid,Card
+360,298,32944,Pending,Insurance
+361,176,34202,Pending,Net Banking
+362,270,21762,Paid,Insurance
+363,48,34489,Pending,Insurance
+364,73,22325,Pending,Insurance
+365,441,21012,Paid,Insurance
+366,414,20235,Paid,Cash
+367,430,5031,Pending,UPI
+368,345,34080,Paid,Net Banking
+369,321,20692,Pending,Insurance
+370,228,47056,Pending,Insurance
+371,199,27140,Pending,UPI
+372,64,44153,Paid,Net Banking
+373,147,17501,Pending,Insurance
+374,371,30056,Pending,Net Banking
+375,157,39447,Pending,Cash
+376,315,39352,Paid,Card
+377,334,21481,Paid,UPI
+378,387,6529,Paid,Cash
+379,230,30210,Paid,UPI
+380,69,13515,Paid,Cash
+381,167,42370,Paid,UPI
+382,101,49241,Pending,UPI
+383,496,34492,Paid,Insurance
+384,490,8414,Paid,UPI
+385,481,44200,Paid,Insurance
+386,328,36990,Paid,Insurance
+387,150,39451,Paid,UPI
+388,144,34507,Paid,Cash
+389,210,38705,Pending,Insurance
+390,423,47603,Paid,Card
+391,293,37960,Pending,Net Banking
+392,283,32926,Pending,Cash
+393,389,19899,Paid,Cash
+394,190,29587,Pending,Cash
+395,480,8966,Pending,UPI
+396,168,41484,Paid,UPI
+397,212,46800,Paid,Insurance
+398,34,2947,Pending,Net Banking
+399,219,38732,Pending,Cash
+400,305,38558,Paid,Card
+401,43,43610,Paid,Cash
+402,29,31011,Pending,Insurance
+403,136,10783,Paid,Net Banking
+404,229,15471,Paid,Net Banking
+405,478,7035,Pending,Insurance
+406,144,16220,Pending,Insurance
+407,31,25893,Paid,Net Banking
+408,171,40830,Paid,Insurance
+409,411,5835,Paid,Net Banking
+410,462,37281,Pending,Insurance
+411,35,28611,Paid,UPI
+412,185,41879,Paid,Insurance
+413,133,44254,Paid,Insurance
+414,418,34237,Paid,Insurance
+415,437,38217,Pending,Card
+416,413,8048,Paid,Cash
+417,488,26980,Pending,Cash
+418,402,21436,Pending,UPI
+419,37,21071,Pending,Card
+420,98,21156,Paid,Insurance
+421,471,37241,Pending,Card
+422,441,12100,Pending,Cash
+423,380,16177,Paid,Net Banking
+424,72,26737,Paid,Insurance
+425,262,6303,Pending,Net Banking
+426,318,36148,Paid,Cash
+427,63,19639,Paid,Card
+428,202,13679,Pending,Card
+429,143,38085,Paid,UPI
+430,58,5538,Paid,Cash
+431,84,23330,Pending,Card
+432,143,24903,Paid,Cash
+433,456,13889,Pending,Net Banking
+434,216,32531,Pending,Net Banking
+435,354,32551,Pending,Net Banking
+436,424,13528,Paid,Card
+437,183,16211,Pending,UPI
+438,8,38258,Pending,Cash
+439,311,18595,Pending,Cash
+440,79,7104,Paid,UPI
+441,137,42820,Paid,Card
+442,318,23032,Paid,Cash
+443,281,29345,Pending,Net Banking
+444,165,49308,Pending,Insurance
+445,376,17099,Paid,Card
+446,473,41796,Paid,Insurance
+447,130,16021,Paid,Card
+448,427,49219,Pending,Insurance
+449,103,15803,Paid,Cash
+450,127,19431,Pending,Cash
+451,54,41064,Pending,Insurance
+452,29,23012,Pending,Net Banking
+453,215,43639,Pending,UPI
+454,41,25806,Paid,Cash
+455,488,17336,Pending,UPI
+456,246,6749,Pending,Cash
+457,41,20874,Pending,UPI
+458,407,10936,Pending,Cash
+459,152,6445,Paid,Cash
+460,168,5403,Pending,UPI
+461,158,16366,Pending,Card
+462,445,15491,Paid,Cash
+463,415,28215,Pending,Cash
+464,150,7574,Pending,Card
+465,61,43669,Pending,Insurance
+466,186,21827,Pending,UPI
+467,495,39828,Pending,Cash
+468,87,6188,Paid,Cash
+469,165,13520,Pending,Card
+470,484,41235,Paid,Insurance
+471,8,19359,Pending,Net Banking
+472,177,44748,Pending,Card
+473,124,17527,Pending,UPI
+474,359,28416,Paid,Insurance
+475,311,7556,Paid,Net Banking
+476,475,30157,Paid,Insurance
+477,397,17190,Paid,Net Banking
+478,382,17644,Paid,UPI
+479,199,33523,Paid,Card
+480,273,2646,Pending,Net Banking
+481,83,35553,Paid,UPI
+482,484,14266,Pending,UPI
+483,196,11101,Pending,Cash
+484,8,16494,Paid,Cash
+485,400,32188,Pending,UPI
+486,407,11272,Pending,Cash
+487,17,35693,Paid,Cash
+488,454,24217,Paid,Cash
+489,92,15877,Pending,UPI
+490,392,6597,Paid,UPI
+491,9,25003,Pending,Insurance
+492,454,44793,Pending,Cash
+493,498,13168,Pending,UPI
+494,79,14316,Pending,Net Banking
+495,383,2388,Paid,Insurance
+496,297,43218,Paid,Insurance
+497,43,2922,Pending,Card
+498,439,21505,Pending,UPI
+499,240,16704,Paid,Cash
+500,50,7571,Paid,Insurance

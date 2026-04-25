@@ -1,0 +1,501 @@
+treatment_id,appointment_id,diagnosis,treatment_cost
+1,182,Heart Issue,19812
+2,80,Heart Issue,4790
+3,102,Diabetes,6377
+4,88,Diabetes,17961
+5,323,Fracture,9843
+6,36,Heart Issue,1733
+7,420,Fever,18480
+8,211,Heart Issue,14073
+9,304,Fever,7092
+10,368,Diabetes,10733
+11,157,Fracture,9470
+12,86,Diabetes,17971
+13,230,Fracture,18919
+14,48,Skin Allergy,17573
+15,422,Skin Allergy,8738
+16,467,Fever,2589
+17,145,Heart Issue,5759
+18,215,Heart Issue,2138
+19,460,Skin Allergy,4173
+20,303,Fever,7013
+21,40,Fracture,17213
+22,291,Fever,10564
+23,182,Skin Allergy,12738
+24,166,Fracture,18862
+25,115,Fever,5264
+26,89,Fever,10557
+27,278,Heart Issue,15507
+28,217,Skin Allergy,16307
+29,355,Skin Allergy,9595
+30,402,Fracture,17155
+31,172,Diabetes,10481
+32,134,Diabetes,17538
+33,140,Fracture,10054
+34,317,Heart Issue,14097
+35,206,Fracture,4984
+36,277,Fever,12464
+37,454,Heart Issue,9669
+38,305,Diabetes,9209
+39,64,Heart Issue,17136
+40,492,Fever,9094
+41,222,Diabetes,17157
+42,317,Fever,19757
+43,77,Fever,17266
+44,250,Heart Issue,4657
+45,420,Fever,8946
+46,144,Diabetes,4882
+47,496,Skin Allergy,8984
+48,486,Fracture,10947
+49,248,Heart Issue,7084
+50,249,Fever,1655
+51,76,Skin Allergy,9451
+52,64,Fracture,9853
+53,260,Skin Allergy,17519
+54,156,Skin Allergy,7943
+55,452,Fracture,15959
+56,196,Heart Issue,2395
+57,434,Heart Issue,17834
+58,40,Fever,12491
+59,376,Diabetes,5853
+60,451,Heart Issue,5083
+61,147,Heart Issue,8248
+62,156,Diabetes,6070
+63,16,Diabetes,15392
+64,156,Fracture,7425
+65,152,Skin Allergy,8557
+66,209,Fracture,16613
+67,110,Fever,11371
+68,242,Heart Issue,9984
+69,326,Skin Allergy,9682
+70,199,Skin Allergy,1217
+71,316,Diabetes,11128
+72,6,Heart Issue,2664
+73,461,Skin Allergy,12692
+74,482,Skin Allergy,7923
+75,380,Heart Issue,5642
+76,214,Heart Issue,15380
+77,182,Fever,17159
+78,97,Fracture,19124
+79,105,Diabetes,9913
+80,450,Fracture,2557
+81,145,Diabetes,5923
+82,73,Fever,1734
+83,306,Fever,5985
+84,366,Fever,15458
+85,253,Diabetes,5054
+86,467,Heart Issue,13590
+87,208,Diabetes,5067
+88,467,Fracture,19528
+89,18,Skin Allergy,14251
+90,14,Fracture,14163
+91,216,Diabetes,9998
+92,178,Fever,16327
+93,443,Skin Allergy,16975
+94,438,Diabetes,16264
+95,466,Fever,1304
+96,260,Fever,6068
+97,75,Heart Issue,11586
+98,458,Heart Issue,6260
+99,5,Diabetes,18514
+100,39,Skin Allergy,18357
+101,157,Fever,3957
+102,352,Diabetes,5191
+103,474,Fever,12250
+104,422,Diabetes,2061
+105,404,Skin Allergy,8858
+106,175,Fracture,17289
+107,370,Heart Issue,15889
+108,191,Diabetes,4845
+109,466,Heart Issue,14225
+110,259,Fever,13856
+111,163,Heart Issue,11427
+112,395,Heart Issue,12452
+113,103,Fracture,13664
+114,452,Fever,17788
+115,371,Fever,8303
+116,144,Fracture,9124
+117,441,Fever,19126
+118,155,Heart Issue,1652
+119,354,Fever,5188
+120,50,Fracture,18518
+121,413,Fracture,7785
+122,276,Heart Issue,13240
+123,377,Diabetes,13561
+124,447,Diabetes,10812
+125,152,Fever,2756
+126,331,Diabetes,18600
+127,273,Diabetes,8078
+128,314,Fracture,17607
+129,446,Diabetes,18811
+130,360,Fracture,5248
+131,134,Heart Issue,11260
+132,204,Fever,1619
+133,425,Heart Issue,7143
+134,495,Skin Allergy,18202
+135,267,Skin Allergy,9088
+136,490,Skin Allergy,15089
+137,394,Skin Allergy,9888
+138,126,Diabetes,19524
+139,75,Heart Issue,11681
+140,51,Skin Allergy,4359
+141,3,Fever,1839
+142,92,Heart Issue,19110
+143,210,Fever,12828
+144,382,Skin Allergy,14855
+145,95,Diabetes,2181
+146,65,Skin Allergy,10691
+147,456,Fever,12763
+148,220,Fracture,16388
+149,88,Skin Allergy,19722
+150,108,Skin Allergy,10233
+151,361,Fever,15898
+152,3,Diabetes,10114
+153,493,Heart Issue,5213
+154,138,Heart Issue,3636
+155,99,Heart Issue,10296
+156,99,Heart Issue,16810
+157,434,Fever,17498
+158,301,Fever,10685
+159,300,Fracture,6493
+160,5,Diabetes,16411
+161,393,Fracture,18375
+162,123,Skin Allergy,15191
+163,127,Fracture,4541
+164,448,Diabetes,6056
+165,310,Skin Allergy,10672
+166,108,Fever,5633
+167,114,Fever,5559
+168,402,Skin Allergy,19569
+169,378,Heart Issue,11549
+170,409,Skin Allergy,4853
+171,75,Fever,10511
+172,377,Skin Allergy,13734
+173,19,Fever,5024
+174,418,Fever,12630
+175,11,Heart Issue,13738
+176,201,Skin Allergy,17711
+177,241,Skin Allergy,19594
+178,358,Fever,12247
+179,226,Diabetes,9910
+180,312,Diabetes,10714
+181,337,Skin Allergy,11305
+182,200,Fracture,9590
+183,477,Diabetes,6757
+184,142,Fever,11859
+185,459,Diabetes,16910
+186,459,Fracture,17330
+187,467,Fever,9924
+188,342,Diabetes,6875
+189,494,Heart Issue,7231
+190,359,Fever,2088
+191,209,Skin Allergy,5205
+192,46,Fever,2130
+193,324,Heart Issue,13760
+194,421,Heart Issue,7447
+195,209,Skin Allergy,7746
+196,186,Fracture,10554
+197,176,Skin Allergy,2715
+198,61,Heart Issue,19329
+199,43,Heart Issue,2157
+200,18,Skin Allergy,11453
+201,463,Fever,8364
+202,489,Fracture,13033
+203,153,Heart Issue,14789
+204,405,Fracture,12143
+205,230,Diabetes,17790
+206,355,Fever,9424
+207,396,Fever,5036
+208,265,Heart Issue,18740
+209,42,Fracture,10589
+210,325,Heart Issue,9315
+211,416,Fever,3453
+212,23,Fever,14679
+213,370,Skin Allergy,1832
+214,271,Diabetes,19658
+215,151,Fracture,1201
+216,471,Diabetes,4878
+217,495,Fracture,12790
+218,38,Diabetes,5768
+219,305,Heart Issue,19676
+220,409,Skin Allergy,18247
+221,209,Fracture,6343
+222,219,Heart Issue,15028
+223,476,Skin Allergy,17424
+224,197,Diabetes,16231
+225,480,Fever,8049
+226,94,Fever,8304
+227,456,Fracture,16831
+228,163,Diabetes,16380
+229,148,Diabetes,14457
+230,145,Skin Allergy,11781
+231,163,Fracture,9867
+232,391,Diabetes,9644
+233,476,Heart Issue,18565
+234,90,Heart Issue,12500
+235,16,Fever,6207
+236,352,Heart Issue,6248
+237,21,Skin Allergy,5977
+238,284,Diabetes,13455
+239,203,Diabetes,12638
+240,173,Fever,9969
+241,240,Fever,12354
+242,323,Fever,18560
+243,150,Fracture,11967
+244,64,Skin Allergy,7501
+245,239,Heart Issue,17839
+246,263,Fracture,2022
+247,152,Fever,17324
+248,6,Diabetes,3409
+249,142,Fever,17017
+250,363,Heart Issue,4716
+251,125,Skin Allergy,12941
+252,378,Fever,7076
+253,390,Fracture,3887
+254,337,Heart Issue,8453
+255,139,Fracture,6924
+256,346,Fracture,13777
+257,267,Fever,7415
+258,169,Skin Allergy,11371
+259,400,Fracture,12224
+260,168,Diabetes,16900
+261,251,Skin Allergy,16878
+262,90,Diabetes,16087
+263,208,Fracture,15495
+264,249,Diabetes,17430
+265,196,Fever,4073
+266,33,Fever,4182
+267,321,Heart Issue,8827
+268,82,Heart Issue,9011
+269,258,Fever,8972
+270,389,Fever,9181
+271,2,Fracture,3581
+272,39,Diabetes,19170
+273,56,Fever,11045
+274,419,Diabetes,7465
+275,45,Diabetes,6803
+276,449,Fracture,2267
+277,154,Fracture,11210
+278,162,Diabetes,19159
+279,369,Fracture,9443
+280,278,Heart Issue,9025
+281,139,Fever,13416
+282,268,Diabetes,2990
+283,300,Diabetes,8531
+284,97,Skin Allergy,9186
+285,407,Fracture,5791
+286,224,Heart Issue,9865
+287,449,Fracture,18239
+288,362,Fracture,6301
+289,326,Heart Issue,17753
+290,34,Heart Issue,15567
+291,358,Fracture,10687
+292,9,Fever,18144
+293,226,Skin Allergy,10817
+294,84,Fever,10785
+295,242,Skin Allergy,2384
+296,259,Heart Issue,9555
+297,471,Heart Issue,13893
+298,192,Heart Issue,18595
+299,315,Heart Issue,10554
+300,44,Heart Issue,17549
+301,203,Fracture,9970
+302,134,Skin Allergy,6104
+303,296,Skin Allergy,14984
+304,413,Diabetes,17701
+305,215,Heart Issue,10221
+306,143,Heart Issue,17716
+307,165,Diabetes,11518
+308,455,Fever,4860
+309,34,Diabetes,19163
+310,278,Fever,17059
+311,197,Fever,2471
+312,26,Heart Issue,8799
+313,341,Fever,17259
+314,334,Diabetes,14806
+315,242,Heart Issue,11880
+316,366,Fracture,9593
+317,345,Diabetes,14374
+318,67,Skin Allergy,15046
+319,392,Skin Allergy,19133
+320,61,Heart Issue,5244
+321,234,Heart Issue,18559
+322,31,Skin Allergy,12149
+323,107,Skin Allergy,14984
+324,106,Heart Issue,11687
+325,85,Diabetes,10146
+326,65,Heart Issue,10782
+327,389,Skin Allergy,9413
+328,9,Heart Issue,12624
+329,428,Fever,16313
+330,356,Heart Issue,18601
+331,376,Heart Issue,6625
+332,26,Heart Issue,10515
+333,68,Fracture,18930
+334,342,Skin Allergy,5364
+335,322,Fever,7204
+336,270,Heart Issue,7380
+337,477,Skin Allergy,18962
+338,248,Fracture,13336
+339,46,Skin Allergy,3602
+340,335,Skin Allergy,1746
+341,40,Diabetes,4694
+342,73,Diabetes,9156
+343,164,Fracture,12829
+344,24,Fracture,11371
+345,333,Fracture,18124
+346,252,Skin Allergy,12632
+347,358,Fracture,8761
+348,150,Fracture,5270
+349,494,Skin Allergy,1332
+350,184,Skin Allergy,12771
+351,99,Fracture,7487
+352,326,Fever,3635
+353,127,Fracture,4112
+354,107,Diabetes,13829
+355,81,Fracture,14373
+356,89,Diabetes,7333
+357,354,Skin Allergy,4533
+358,238,Fever,2232
+359,421,Heart Issue,11565
+360,471,Fracture,7421
+361,57,Diabetes,2468
+362,262,Fracture,7741
+363,38,Fever,16919
+364,227,Fever,5258
+365,274,Fever,7976
+366,41,Heart Issue,7712
+367,233,Fracture,16819
+368,308,Fracture,7218
+369,363,Fracture,2231
+370,470,Fever,6566
+371,171,Heart Issue,17836
+372,343,Diabetes,1432
+373,346,Fever,11203
+374,155,Fracture,10267
+375,66,Diabetes,12586
+376,438,Heart Issue,18991
+377,167,Skin Allergy,3705
+378,180,Skin Allergy,4695
+379,480,Heart Issue,5464
+380,229,Skin Allergy,17843
+381,24,Skin Allergy,10450
+382,411,Skin Allergy,12501
+383,465,Fracture,10193
+384,367,Diabetes,14980
+385,196,Fracture,13908
+386,332,Heart Issue,9069
+387,409,Fever,13477
+388,323,Fracture,8829
+389,160,Diabetes,8220
+390,354,Skin Allergy,13559
+391,167,Heart Issue,10794
+392,133,Fracture,6282
+393,46,Fever,11725
+394,11,Diabetes,19145
+395,489,Fever,15831
+396,418,Skin Allergy,9432
+397,344,Fracture,5098
+398,50,Diabetes,10955
+399,302,Heart Issue,17383
+400,17,Diabetes,4377
+401,294,Diabetes,14376
+402,283,Heart Issue,12614
+403,162,Fever,3135
+404,248,Heart Issue,8283
+405,361,Heart Issue,10334
+406,61,Skin Allergy,5100
+407,295,Skin Allergy,9453
+408,416,Heart Issue,14724
+409,117,Heart Issue,6602
+410,213,Fracture,16404
+411,70,Skin Allergy,18770
+412,433,Diabetes,15485
+413,369,Diabetes,3874
+414,354,Fracture,13941
+415,77,Diabetes,15811
+416,49,Fracture,11087
+417,442,Diabetes,9886
+418,126,Fracture,10378
+419,455,Skin Allergy,8412
+420,355,Fracture,15157
+421,149,Fracture,12233
+422,57,Skin Allergy,18756
+423,28,Fever,4118
+424,242,Fracture,9468
+425,364,Fever,6290
+426,135,Heart Issue,2851
+427,160,Fever,11036
+428,238,Fever,19255
+429,297,Heart Issue,4511
+430,353,Skin Allergy,15219
+431,487,Diabetes,3586
+432,269,Heart Issue,2992
+433,121,Fever,1948
+434,61,Heart Issue,4844
+435,446,Diabetes,4052
+436,443,Skin Allergy,12952
+437,376,Fever,13251
+438,359,Diabetes,16468
+439,212,Skin Allergy,14032
+440,95,Fever,11835
+441,59,Heart Issue,4581
+442,236,Heart Issue,7184
+443,108,Fever,16716
+444,457,Fever,16920
+445,175,Heart Issue,17273
+446,318,Heart Issue,17643
+447,339,Heart Issue,3352
+448,149,Heart Issue,18122
+449,307,Skin Allergy,1519
+450,189,Heart Issue,5777
+451,60,Diabetes,6801
+452,138,Heart Issue,4194
+453,237,Fever,13534
+454,275,Diabetes,12617
+455,389,Diabetes,15841
+456,135,Skin Allergy,14031
+457,112,Skin Allergy,18699
+458,401,Diabetes,17652
+459,456,Heart Issue,16913
+460,246,Diabetes,2906
+461,94,Diabetes,13953
+462,457,Fracture,8249
+463,391,Skin Allergy,15167
+464,400,Diabetes,2489
+465,203,Fever,18664
+466,187,Diabetes,18750
+467,467,Skin Allergy,13005
+468,226,Fever,13954
+469,326,Heart Issue,9102
+470,115,Skin Allergy,3140
+471,238,Heart Issue,19436
+472,306,Skin Allergy,13464
+473,22,Heart Issue,11239
+474,135,Fever,11762
+475,294,Skin Allergy,14526
+476,265,Heart Issue,4720
+477,272,Fever,12193
+478,280,Fracture,10608
+479,58,Fracture,7343
+480,11,Heart Issue,14123
+481,459,Fracture,3426
+482,3,Fever,14296
+483,91,Fever,15098
+484,147,Fracture,11007
+485,327,Heart Issue,10785
+486,254,Fracture,12394
+487,15,Diabetes,1484
+488,498,Diabetes,7258
+489,268,Skin Allergy,8831
+490,213,Fracture,4111
+491,453,Fracture,18956
+492,131,Fracture,8099
+493,106,Skin Allergy,19294
+494,112,Diabetes,6531
+495,493,Skin Allergy,11255
+496,404,Heart Issue,6146
+497,404,Diabetes,19935
+498,304,Heart Issue,17931
+499,382,Skin Allergy,9833
+500,126,Fracture,4132
